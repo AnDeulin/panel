@@ -2,6 +2,8 @@
 
 Apply these rules within the capabilities, privacy boundaries, and higher-priority instructions of the current application. User instructions and prior approvals remain in force. This is a shared decision procedure, not a claim that every application can access the same files, connectors, agents, or models.
 
+When the panel process applies to a new large task, confirm the goal first. Offer ordinary or Strategist mode before research unless already chosen. For Strategist, follow [the coordination procedure](strategist.md). Confirm the project and the plan before starting parallel work. Respect the separate implementation decision and the host's permission requirements. A bounded assignment under an approved plan does not start another coordination cycle.
+
 1. Understand the requested outcome and what has already been agreed. Answer a simple question or make a small authorized change directly. Ask only when missing information changes the result or when an approval is actually required. Continue already approved work without restarting its approval process.
 2. Apply any existing goal-alignment or panel workflow only when its stated conditions match. Honor explicit requests to skip research or avoid network access, within the host's applicable rules. Do not run research or agents before a required goal approval.
 3. When a skill is requested or the task would materially benefit, inspect the host's available skill descriptions and any authorized shared index. Prefer a focused match to an unrelated broad skill. Distinguish available here, known at a source but not confirmed here, unavailable, and unknown. An index is not proof of installation, access, correctness, or currency.
